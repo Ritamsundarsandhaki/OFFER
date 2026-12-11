@@ -1,0 +1,458 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Internship Offer Letter - #{name} | cloudwent.com
+    style.
+      @page {
+        size: A4;
+        margin: 20mm 18mm;
+      }
+      body {
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 11pt;
+        line-height: 1.6;
+        color: #000000;
+        margin: 0 auto;
+        padding: 20px;
+        max-width: 210mm;
+        background-color: #ffffff;
+      }
+      .print-domain-bar {
+        display: none;
+      }
+      .header-table {
+        width: 100%;
+        margin-bottom: 10px;
+        border-collapse: collapse;
+      }
+      .header-left {
+        text-align: left;
+        vertical-align: bottom;
+      }
+      .header-right {
+        text-align: right;
+        vertical-align: bottom;
+        width: 200px;
+      }
+      .logo-img {
+        max-width: 150px;
+        height: auto;
+        display: block;
+        margin-left: auto;
+      }
+      .company-title {
+        font-size: 20pt;
+        font-weight: bold;
+        letter-spacing: 1px;
+        color: #143666;
+        margin: 0;
+      }
+      .company-details {
+        margin-top: 5px;
+        font-size: 10.5pt;
+        line-height: 1.4;
+        color: #333333;
+      }
+      .partition-line {
+        border-top: 2px solid #143666;
+        margin-top: 5px;
+        margin-bottom: 22px;
+        width: 100%;
+      }
+      .meta-line { margin-bottom: 5px; }
+      .recipient-block {
+        margin-top: 18px;
+        margin-bottom: 18px;
+        line-height: 1.4;
+      }
+      .subject-line {
+        font-weight: bold;
+        margin-top: 18px;
+        margin-bottom: 18px;
+      }
+      .salutation { margin-bottom: 15px; }
+      p {
+        margin-top: 0;
+        margin-bottom: 14px;
+        text-align: justify;
+      }
+      ul {
+        margin-top: 0;
+        margin-bottom: 15px;
+        padding-left: 25px;
+      }
+      li { margin-bottom: 5px; }
+      .timeline-table,
+      .annexure-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 18px 0;
+        font-size: 11pt;
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .timeline-table th,
+      .timeline-table td,
+      .annexure-table th,
+      .annexure-table td {
+        border: 1px solid #143666;
+        padding: 9px 10px;
+        text-align: left;
+      }
+      .timeline-table th,
+      .annexure-table th {
+        background-color: #143666;
+        color: #ffffff;
+        font-weight: bold;
+      }
+      .timeline-table tr:nth-child(even),
+      .annexure-table tr:nth-child(even) {
+        background-color: #f9f9f9;
+      }
+      .total-row {
+        font-weight: bold;
+        background-color: #e8edf4 !important;
+      }
+      .section-heading {
+        text-align: center;
+        font-size: 13pt;
+        font-weight: bold;
+        margin-top: 24px;
+        margin-bottom: 16px;
+        text-decoration: underline;
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+      .tc-item {
+        margin-bottom: 14px;
+        text-align: justify;
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .tc-title {
+        font-weight: bold;
+        margin-bottom: 4px;
+      }
+      .sign-section {
+        margin-top: 32px;
+        line-height: 1.3;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .acceptance-block {
+        margin-top: 26px;
+        border-top: 1px dashed #000000;
+        padding-top: 18px;
+        line-height: 1.6;
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .acceptance-title {
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 14px;
+        text-decoration: underline;
+      }
+      .annexure-note {
+        font-size: 10.5pt;
+        font-style: italic;
+        margin-top: 10px;
+        margin-bottom: 20px;
+      }
+      .print-actions {
+        margin-bottom: 20px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .btn {
+        background-color: #143666;
+        color: #ffffff;
+        border: none;
+        padding: 8px 16px;
+        font-size: 10.5pt;
+        cursor: pointer;
+        border-radius: 4px;
+        text-decoration: none;
+      }
+      @media print {
+        body {
+          padding: 0;
+          margin: 0;
+          max-width: none;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+        .print-actions { display: none; }
+        .print-domain-bar {
+          display: block;
+          text-align: right;
+          font-size: 9.5pt;
+          color: #143666;
+          border-bottom: 1px solid #cccccc;
+          padding-bottom: 4px;
+          margin-bottom: 12px;
+        }
+      }
+
+  body
+    .print-domain-bar cloudwent.com
+
+    .print-actions
+      a.btn(href="/") &larr; Edit Details
+      button.btn(onclick="window.print()") Print / Save PDF
+
+    //- HEADER
+    table.header-table
+      tr
+        td.header-left
+          .company-title CLOUDWENT
+          .company-details
+            | CloudWent
+            br
+            | Bhopal, Madhya Pradesh, India
+            br
+            | Email: hr@cloudwent.com
+            br
+            | Website: https://cloudwent.com
+        td.header-right
+          img.logo-img(src="/assets/logo.png", alt="CloudWent Logo")
+
+    .partition-line
+
+    //- OFFER DETAILS
+    .meta-line
+      strong Date:
+      |  #{issueDate}
+    .meta-line
+      strong Offer Letter Ref No.:
+      |  #{refNo}
+
+    //- RECIPIENT
+    .recipient-block
+      | To
+      br
+      strong #{name}
+      br
+      | Residential Address: #{address}
+      br
+      | Phone No: #{phone}
+
+    .subject-line Subject: Internship Offer Letter
+
+    .salutation Dear #{cleanName},
+
+    p
+      | We are pleased to offer you the position of 
+      strong #{role}
+      |  at CloudWent, based in Bhopal, Madhya Pradesh, under a Remote-first and Hybrid work model.
+
+    p Your internship details are as follows:
+
+    ul
+      li
+        strong Position:
+        |  #{role}
+      li
+        strong Internship Duration:
+        |  #{durationMonths} Months (#{startDate} to #{endDate})
+      li
+        strong Joining Date:
+        |  #{startDate}
+      li
+        strong Work Mode:
+        |  #{workMode}
+      li
+        strong Monthly Stipend:
+        |  ₹#{monthlyStipendFormatted} per month
+      li
+        strong Total Stipend:
+        |  ₹#{totalStipendFormatted} for the complete #{durationMonths}-month internship
+
+    p
+      strong Stipend and Internship Timeline:
+
+    table.timeline-table
+      thead
+        tr
+          th Timeline Period
+          th Stipend / Compensation Structure
+          th Milestone Outcome
+      tbody
+        each row in timelineRows
+          tr
+            td
+              strong #{row.label}
+            td ₹#{row.stipend} / Month
+            td #{row.milestone}
+        tr.total-row
+          td
+            strong Total #{durationMonths} Months (#{startDate} – #{endDate})
+          td
+            strong ₹#{totalStipendFormatted} Total Stipend
+          td Successful Completion of Internship
+
+    p
+      | The internship is designed to provide practical exposure to real-world engineering projects, software development workflows, scalable systems, cloud technologies, and collaborative product development practices within an early-stage startup environment.
+
+    p
+      | Your internship with the Company will be subject to strict adherence to the policies, procedures, confidentiality standards, and professional conduct expected at CloudWent.
+
+    p
+      | The internship period shall be for #{durationMonths} months. During this period, your performance, contribution, and conduct will be reviewed.
+
+    p
+      | This offer is subject to successful background verification and satisfactory conduct throughout the internship period.
+
+    p
+      | Upon acceptance of the terms and conditions of this offer letter, either party may terminate the internship by providing one (1) week notice, unless otherwise agreed upon by the Company. No leave shall be availed during the notice period without prior approval.
+
+    p Upon successful completion of the internship, you may be eligible for:
+    ul
+      li Internship Completion Certificate
+      li Letter of Recommendation (Performance Based)
+      li Future full-time or paid internship opportunities
+      li PPO (Pre-Placement Opportunity), subject to performance
+
+    p
+      | We welcome you to join CloudWent and would be delighted to have you contribute towards building impactful engineering solutions.
+
+    p If you have any questions, please feel free to contact the undersigned.
+
+    //- SIGNATURE
+    .sign-section
+      div
+        | With Regards,
+        br
+        br
+        | For CloudWent
+        br
+        br
+        | Human Resources (HR)
+        br
+        | Talent Acquisition Team
+        br
+        | CloudWent
+        br
+        | Bhopal, Madhya Pradesh
+      div
+        img(src="/assets/signature.png", alt="Signature", style="width: 150px; height: auto;")
+
+    //- ACCEPTANCE
+    .acceptance-block
+      .acceptance-title Acceptance of Offer
+      p
+        | I accept the aforesaid terms and conditions of this internship offer and agree to keep the contents of this document confidential.
+      p
+        | I will join on 
+        strong #{startDate}
+      br
+      | Name: #{cleanName}
+      br
+      | Signature: _______________________
+      br
+      | Date: ___________________________
+
+    //- ANNEXURE
+    .section-heading Annexure – Stipend Structure
+
+    table.annexure-table
+      thead
+        tr
+          th Components
+          th Monthly (INR)
+          th Total (INR)
+      tbody
+        each item in annexure
+          tr
+            td #{item.component}
+            td #{item.monthly.toLocaleString('en-IN')}
+            td #{item.total.toLocaleString('en-IN')}
+        tr.total-row
+          td
+            strong Total Monthly Stipend
+          td
+            strong #{monthlyStipendFormatted}
+          td
+            strong #{totalStipendFormatted}
+        tr
+          td(colspan="3")
+            strong Total Stipend (#{durationMonths} Months)
+            |  &nbsp; ₹#{totalStipendFormatted}
+
+    .annexure-note
+      | Note: The stipend structure may vary based on performance, attendance, project contribution, and company policy. CloudWent reserves the right to revise stipend components as required.
+
+    //- TERMS & CONDITIONS
+    .section-heading Terms &amp; Conditions
+
+    .tc-item
+      .tc-title 1. Internship Period
+      | The internship shall be for a duration of #{durationMonths} months, commencing from #{startDate} to #{endDate}. Any extension or continuation of the internship shall remain solely at the discretion of CloudWent based on business requirements and performance evaluation.
+
+    .tc-item
+      .tc-title 2. Nature of Internship
+      | This internship is provided for educational, training, and professional development purposes. The intern shall work on real-world engineering projects, technical systems, research, software development, and collaborative product development initiatives under the supervision of CloudWent.
+
+    .tc-item
+      .tc-title 3. Work Mode and Availability
+      | The internship shall follow a #{workMode} work model. The intern shall maintain timely communication, attend assigned meetings, and remain reasonably available during project collaboration hours.
+
+    .tc-item
+      .tc-title 4. Compensation &amp; Stipend Model
+      | CloudWent will provide the intern with a fixed stipend of ₹#{monthlyStipendFormatted} per month for the complete #{durationMonths} month internship period. The total stipend payable for the full internship duration shall be ₹#{totalStipendFormatted}, subject to satisfactory participation, assigned work, and compliance with company policies.
+      br
+      br
+      | No additional salary, reimbursement, or employment benefits shall be applicable unless explicitly communicated in writing.
+
+    .tc-item
+      .tc-title 5. Pre-Placement Opportunity (PPO)
+      | Upon the successful completion of the full #{durationMonths} month internship tenure, the candidate may be reviewed for a Pre-Placement Opportunity (PPO) to transition into regular employment. Any PPO or employment opportunity shall remain strictly contingent on technical performance, task completion, business requirements, and collaborative conduct during the internship.
+
+    .tc-item
+      .tc-title 6. Notice Period and Termination
+      | Either party may terminate the internship by providing a minimum one (1) week written notice. CloudWent reserves the right to terminate the internship based on business requirements, project restructuring, organizational changes, or performance concerns.
+      br
+      br
+      | Additionally, CloudWent may terminate the internship with immediate effect and without prior notice in cases involving:
+      ul
+        li Misconduct or unethical behavior
+        li Breach of confidentiality
+        li Unauthorized access or misuse of company systems
+        li Non-performance or repeated inactivity
+        li Violation of company policies
+        li Harassment, abuse, or inappropriate behavior
+        li Unauthorized sharing of source code or company information
+      | The intern may voluntarily discontinue the internship by providing a minimum one (1) week written notice.
+
+    .tc-item
+      .tc-title 7. Ownership of Work / Intellectual Property
+      | All software, source code, APIs, repositories, infrastructure, documentation, databases, systems, product ideas, architecture, technical assets, internal tools, business logic, designs, research, inventions, and any work created, modified, contributed to, or developed during the internship shall remain the sole and exclusive intellectual property of CloudWent.
+
+    .tc-item
+      .tc-title 8. Restriction on Personal Use of Company Code
+      | The intern shall not copy company code for personal projects, reuse CloudWent systems externally, open-source or publicly distribute company work, sell or claim ownership of company software, or create competing systems using CloudWent code.
+
+    .tc-item
+      .tc-title 9. Confidentiality Agreement (NDA)
+      | The intern agrees to maintain strict confidentiality regarding all proprietary and confidential information of CloudWent, including source code, documentation, infrastructure, API keys, business plans, and customer data during and after the internship.
+
+    .tc-item
+      .tc-title 10. Repository and System Access
+      | All access granted to Git repositories, servers, cloud infrastructure, CI/CD pipelines, databases, and internal dashboards shall remain the property of CloudWent and may be revoked at any time without prior notice.
+
+    .tc-item
+      .tc-title 11. Professional Conduct and Performance
+      | The intern shall maintain professionalism, timely communication, ethical conduct, and quality standards while working on assigned tasks.
+
+    .tc-item
+      .tc-title 12. Certificate, Recommendation, and PPO
+      | Issuance of Internship Completion Certificate, Letter of Recommendation (LOR), PPO, or future employment opportunities shall be solely based on internship performance, task completion, professional conduct, and project contribution.
+
+    .tc-item
+      .tc-title 13. Return of Company Materials
+      | Upon completion or termination of the internship, the intern shall immediately cease access to all company systems and return/delete all confidential files, code, credentials, and proprietary information belonging to CloudWent.

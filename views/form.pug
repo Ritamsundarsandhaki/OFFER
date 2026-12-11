@@ -1,0 +1,83 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    title CloudWent Offer Letter Generator
+    style.
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        padding: 40px;
+      }
+      .card {
+        max-width: 560px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 28px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+      }
+      h2 {
+        color: #143666;
+        margin-top: 0;
+      }
+      label {
+        display: block;
+        margin-top: 14px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      input {
+        width: 100%;
+        padding: 9px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      button {
+        margin-top: 22px;
+        width: 100%;
+        padding: 11px;
+        background: #143666;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-size: 15px;
+        cursor: pointer;
+      }
+  body
+    .card
+      h2 Generate CloudWent Offer Letter
+      form(action="/offer", method="POST")
+        label Candidate Full Name
+        input(type="text", name="name", value="Mr. Rishi Bisen", required)
+
+        label Residential Address
+        input(type="text", name="address", value="Sector A Sonagiri, Bhopal, Madhya Pradesh", required)
+
+        label Phone Number
+        input(type="text", name="phone", value="+91 9302683269", required)
+
+        label Role / Position
+        input(type="text", name="role", value="Software Engineering Intern", required)
+
+        label Offer Reference No.
+        input(type="text", name="refNo", value="CW/INT/2026/SEI-009", required)
+
+        label Issue Date
+        input(type="text", name="issueDate", value="09/12/2026", required)
+
+        label Start Date
+        input(type="text", name="startDate", value="01 November 2026", required)
+
+        label End Date
+        input(type="text", name="endDate", value="30 January 2027", required)
+
+        label Duration (Months)
+        input(type="number", name="durationMonths", value="3", min="1", max="12", required)
+
+        label Monthly Stipend (INR)
+        input(type="number", name="monthlyStipend", value="2000", min="0", required)
+
+        button(type="submit") Generate Offer Letter
